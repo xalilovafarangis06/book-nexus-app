@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993856129566",
+    "project_id": "cosmic-50767",
+    "storage_bucket": "cosmic-50767.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993856129566:android:7c4e605323e489eff0fc0f",
+        "android_client_info": {
+          "package_name": "com.example.cosmic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtcfTltlRrcwv-4wfBCKe77pGO_uXEjdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
